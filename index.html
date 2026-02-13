@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Valentine ❤️</title>
+<style>
+body {
+    text-align: center;
+    background: linear-gradient(to right, #ff9a9e, #fecfef);
+    font-family: Arial;
+    overflow: hidden;
+}
+
+h1 {
+    margin-top: 30px;
+    color: white;
+    font-size: 28px;
+}
+
+img {
+    width: 280px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 0 20px pink;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 20px;
+    margin: 15px;
+    cursor: pointer;
+}
+
+#yes {
+    background-color: red;
+    color: white;
+}
+
+#no {
+    background-color: white;
+    position: absolute;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Will you be my Valentine? ❤️</h1>
+
+<img src="YOUR_IMAGE_LINK_HERE">
+
+<br>
+
+<button id="yes" onclick="yesClicked()">Yes ❤️</button>
+<button id="no">No 😭</button>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover", function() {
+    noBtn.style.top = Math.random() * window.innerHeight + "px";
+    noBtn.style.left = Math.random() * window.innerWidth + "px";
+});
+
+function yesClicked() {
+    document.body.innerHTML = "<h1 style='color:white;margin-top:40%;'>YAYYYY ❤️ I LOVE YOU SO MUCH 😭💕</h1>";
+}
+</script>
+
+</body>
+</html>
